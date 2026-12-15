@@ -1,10 +1,377 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
+
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Обо мне — Growing Landing</title>
+
+    <link rel="stylesheet" href="public/style.css">
+    <link rel="stylesheet" href="public/about.css">
+    <script src="src/about.js" defer></script>
+
+
 </head>
+
 <body>
-$END$
+
+<header class="header" id="top">
+    <div class="container header-inner">
+
+        <a class="brand" href="index.html">
+            <span class="brand-mark">G</span>
+            grow<span class="brand-dot">.</span>dev
+        </a>
+
+        <nav class="nav" aria-label="Основная навигация">
+            <a href="index.html">Главная</a>
+            <a href="about.html">Обо мне</a>
+            <a href="index.html#services">Услуги</a>
+            <a href="index.html#projects">Проекты</a>
+            <a href="index.html#contact">Контакты</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<main>
+
+    <section class="section container" id="about">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">01 / Обо мне</p>
+
+                <h1>
+                    Немного <em>обо мне.</em>
+                </h1>
+            </div>
+
+            <p class="section-intro">
+                Лабораторная работа №7:
+                условия и логические операторы JavaScript.
+            </p>
+
+        </div>
+
+
+        <div class="about-grid">
+
+            <div class="about-panel">
+
+                <div class="panel-icon">✳</div>
+
+                <h2 id="profile-name">Бегайым</h2>
+
+                <p id="profile-profession">
+                    Профессия: студент
+                </p>
+
+                <p>Город: <span id="profile-city">
+                    Токмок
+                </span></p>
+
+                <p>Возраст: <span id="profile-age">
+                </span></p>
+
+            </div>
+
+
+            <aside class="learning-panel">
+
+                <p class="learning-caption">
+                    ЛАБОРАТОРНАЯ №7
+                </p>
+
+                <p>
+                    В этой работе используются
+                    if, else if, else, switch,
+                    логические операторы и тернарный оператор.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <section class="section section-soft lab7-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="section-label">
+                        02 / Условия
+                    </p>
+
+                    <h2>
+                        Лабораторная <em>работа №7.</em>
+                    </h2>
+                </div>
+
+                <p class="section-intro">
+                    Условия и логические операторы в JavaScript.
+                </p>
+
+            </div>
+
+
+            <div class="lab7-grid">
+
+
+                <!-- ЗАДАНИЕ 1 -->
+                <div class="lab7-card">
+
+                    <h2>
+                        Мой уровень разработчика
+                    </h2>
+
+                    <p class="lab7-result">
+                        <strong>Количество проектов:</strong>
+                        <span id="level-projects"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Уровень:</strong>
+                        <span id="developer-level"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Возраст:</strong>
+                        <span id="age-status"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Junior:</strong>
+                        <span id="junior-status"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Опыт:</strong>
+                        <span id="experience-result"></span>
+                    </p>
+
+                </div>
+
+
+                <div class="lab7-card">
+
+                    <h2>
+                        Доступ и стоимость услуг
+                    </h2>
+
+                    <p class="lab7-result">
+                        <strong>Доступ:</strong>
+                        <span id="access-status"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Исходная цена:</strong>
+                        <span id="base-price"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Скидка:</strong>
+                        <span id="discount-percent"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Сумма скидки:</strong>
+                        <span id="discount-amount"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Итоговая стоимость:</strong>
+                        <span id="final-price"></span>
+                    </p>
+
+                </div>
+
+
+                <div class="lab7-card">
+
+                    <h2>
+                        Выбор категории проекта
+                    </h2>
+
+                    <label for="projectType">
+                        Выберите категорию:
+                    </label>
+
+                    <select id="projectType">
+                        <option value="web" selected>Веб-сайт</option>
+                        <option value="mobile">Мобильное приложение</option>
+                        <option value="game">Игра</option>
+                        <option value="design">UX/UI дизайн</option>
+                        <option value="other">Другое</option>
+                    </select>
+
+                    <p class="lab7-result">
+                        <strong>Категория:</strong>
+                        <span id="project-category"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Описание:</strong>
+                        <span id="project-description"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Пример:</strong>
+                        <span id="project-example"></span>
+                    </p>
+
+                </div>
+
+
+                <div class="lab7-card">
+
+                    <h2>
+                        Логические проверки
+                    </h2>
+
+                    <p class="lab7-result">
+                        <strong>Зарегистрирован:</strong>
+                        <span id="registered-result"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Роль:</strong>
+                        <span id="role-result"></span>
+                    </p>
+
+                    <p class="lab7-result">
+                        <strong>Может получить доступ:</strong>
+                        <span id="logic-result"></span>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="lab7-final">
+
+                <p class="section-label">
+                    03 / Итог
+                </p>
+
+                <h2>
+                    Итоговая карточка <em>разработчика.</em>
+                </h2>
+
+                <p>
+                    <strong>Имя:</strong>
+                    <span id="final-name"></span>
+                </p>
+
+                <p>
+                    <strong>Возраст:</strong>
+                    <span id="final-age"></span>
+                </p>
+
+                <p>
+                    <strong>Статус совершеннолетия:</strong>
+                    <span id="final-age-status"></span>
+                </p>
+
+                <p>
+                    <strong>Проектов:</strong>
+                    <span id="final-projects"></span>
+                </p>
+
+                <p>
+                    <strong>Уровень:</strong>
+                    <span id="final-level"></span>
+                </p>
+
+                <p>
+                    <strong>Опыт:</strong>
+                    <span id="final-experience"></span>
+                </p>
+
+                <p>
+                    <strong>Junior:</strong>
+                    <span id="final-junior"></span>
+                </p>
+
+                <p>
+                    <strong>Категория проекта:</strong>
+                    <span id="final-category"></span>
+                </p>
+
+                <p>
+                    <strong>Описание:</strong>
+                    <span id="final-description"></span>
+                </p>
+
+                <p>
+                    <strong>Пример:</strong>
+                    <span id="final-example"></span>
+                </p>
+
+                <p>
+                    <strong>Доступ:</strong>
+                    <span id="final-access"></span>
+                </p>
+
+                <p>
+                    <strong>Исходная цена:</strong>
+                    <span id="final-base-price"></span>
+                </p>
+
+                <p>
+                    <strong>Скидка:</strong>
+                    <span id="final-discount"></span>
+                </p>
+
+                <p>
+                    <strong>Итоговая стоимость:</strong>
+                    <span id="final-cost"></span>
+                </p>
+
+                <p>
+                    <strong>Статус проекта:</strong>
+                    <span id="project-status"></span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div class="container footer-inner">
+
+        <a class="brand" href="index.html">
+
+            <span class="brand-mark">G</span>
+            grow<span class="brand-dot">.</span>dev
+
+        </a>
+
+        <span>
+            Учебный проект · Growing Landing
+        </span>
+
+        <a href="index.html">
+            На главную ↑
+        </a>
+
+    </div>
+
+</footer>
+
 </body>
 </html>

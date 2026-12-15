@@ -1,0 +1,56 @@
+.lab7-section {
+    margin-top: 40px;
+}
+
+.lab7-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.lab7-card {
+    padding: 25px;
+    border-radius: 16px;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+}
+
+.lab7-card h2 {
+    margin-top: 0;
+}
+
+.lab7-result {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    background: #f5f5f5;
+}
+
+.lab7-card select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.lab7-final {
+    margin-top: 20px;
+    padding: 30px;
+    border-radius: 18px;
+    background: #f0f0f0;
+}
+
+.lab7-error {
+    background: #ffe5e5;
+}
+
+.lab7-success {
+    background: #e5f8e9;
+}
+
+@media (max-width: 700px) {
+    .lab7-grid {
+        grid-template-columns: 1fr;
+    }
+}
