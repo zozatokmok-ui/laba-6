@@ -1,0 +1,144 @@
+$primary: #0c3a85;
+$secondary: #2841bf;
+$gradient-start: #062352;
+$gradient-end: #3411a8;
+$text-color: #7aabfa;
+$white: #ffffff;
+
+$padding: 10px;
+$radius: 20px;
+$font-size: 16px;
+
+html {
+    height: 100%;
+    background: linear-gradient(
+            to right,
+            $gradient-start,
+            $gradient-end
+    );
+    font-family: "Comic Sans MS", sans-serif;
+    color: $text-color;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    background-color: $primary;
+    padding: $padding;
+    text-align: center;
+    border-bottom: 5px double $secondary;
+
+    h1 {
+        font-size: 32px;
+    }
+}
+
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: $padding;
+    background-color: $primary;
+    border: 3px solid $secondary;
+    border-radius: $radius;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hello {
+    text-align: center;
+
+    h1 {
+        font-size: 36px;
+    }
+
+    p {
+        font-size: $font-size;
+        line-height: 1.5;
+    }
+}
+
+.aboutMe {
+    width: 85%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: $padding;
+    background-color: $primary;
+    border: 3px solid $secondary;
+    border-radius: $radius;
+
+    h2 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: $font-size;
+        line-height: 1.6;
+    }
+}
+
+#form-container {
+    width: 400px;
+    max-width: 85%;
+    margin: 10px auto;
+    padding: 30px;
+    background: $white;
+    border-radius: $radius;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.4);
+
+    label {
+        display: block;
+        margin-top: 15px;
+        margin-bottom: 7px;
+        color: #444;
+        font-weight: bold;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        padding: 12px;
+        box-sizing: border-box;
+        border: 2px solid #ddd;
+        border-radius: 10px;
+        font-size: 15px;
+        outline: none;
+        transition: 0.3s;
+
+        &:focus {
+            border-color: #667eea;
+        }
+    }
+
+    button {
+        width: 100%;
+        margin-top: 25px;
+        padding: 13px;
+        border: none;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: $white;
+        font-size: $font-size;
+        cursor: pointer;
+        transition: 0.3s;
+
+        &:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 7px 15px rgba(118, 75, 162, 0.4);
+        }
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: $primary;
+    color: $text-color;
+    border-top: 5px double $secondary;
+
+    p {
+        font-size: $font-size;
+        line-height: 1.5;
+    }
+}
