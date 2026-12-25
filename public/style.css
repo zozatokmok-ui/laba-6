@@ -2165,3 +2165,26 @@ body.dark .service-order:hover {
     background: var(--accent);
     color: #14131f;
 }
+
+[hidden] { display: none !important; }
+.fav-filter { border: 1px solid #e6defe; background: #faf9ff; color: var(--accent); border-radius: .9rem; padding: .85rem 1.1rem; font-weight: 700; }
+body.dark .fav-filter { background: var(--dk-surface-2); border-color: #3b3868; }
+.fav-filter[aria-pressed="true"], body.dark .fav-filter[aria-pressed="true"] { background: #7455e8; color: #fff; }
+.heart { position: absolute; top: 1rem; right: 1rem; z-index: 4; width: 2.6rem; height: 2.6rem; border: 0; border-radius: 50%; background: #fff; color: #e0457b; font-size: 1.4rem; }
+#form-status { display: flex; align-items: center; gap: .6rem; font-weight: 700; }
+.spinner { display: inline-block; width: 16px; height: 16px; border: 3px solid #c7d2fe; border-top-color: #7c3aed; border-radius: 50%; animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+#form-status.loading { color: #c4b5fd; }
+#form-status.success { color: #86efac; }
+#form-status.error { color: #fca5a5; }
+
+#blog-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-block: 1.5rem; align-items: start; }
+.blog-card { border: 1px solid var(--border); border-radius: 1rem; padding: 1.4rem; overflow-wrap: anywhere; }
+.blog-card p { color: var(--muted); line-height: 1.7; }
+.blog-card small { display: block; margin-bottom: .8rem; font-weight: 700; }
+.blog-controls { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
+.blog-controls input, .blog-controls select, .blog-read, #blog-more, #blog-retry, .retry { padding: .7rem 1rem; border: 1px solid var(--border); border-radius: .7rem; background: transparent; color: var(--ink); }
+body.dark .blog-controls option { background: #1d1c31; }
+.comment { border-top: 1px dashed var(--border); margin-top: 1rem; padding-top: .8rem; }
+@media (max-width: 60rem) { #blog-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 34rem) { #blog-list { grid-template-columns: 1fr; } }

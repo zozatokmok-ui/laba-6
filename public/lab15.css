@@ -1,0 +1,10 @@
+#blog-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-block: 1.5rem; align-items: start; }
+.blog-card { border: 1px solid var(--border); border-radius: 1rem; padding: 1.4rem; overflow-wrap: anywhere; }
+.blog-card p { color: var(--muted); line-height: 1.7; }
+.blog-card small { display: block; margin-bottom: .8rem; font-weight: 700; }
+.blog-controls { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
+.blog-controls input, .blog-controls select, .blog-read, #blog-more, #blog-retry, .retry { padding: .7rem 1rem; border: 1px solid var(--border); border-radius: .7rem; background: transparent; color: var(--ink); }
+body.dark .blog-controls option { background: #1d1c31; }
+.comment { border-top: 1px dashed var(--border); margin-top: 1rem; padding-top: .8rem; }
+@media (max-width: 60rem) { #blog-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 34rem) { #blog-list { grid-template-columns: 1fr; } }
