@@ -1,0 +1,168 @@
+[
+  {
+    "id": 1,
+    "title": "Creative Studio",
+    "description": "Современный сайт для творческой студии.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "public/images/project-01.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Travel World",
+    "description": "Сайт туристического агентства.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 4,
+    "year": 2025,
+    "image": "public/images/project-02.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Beauty Space",
+    "description": "Лендинг студии красоты.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "public/images/project-03.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Coffee House",
+    "description": "Сайт уютной кофейни.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 4,
+    "year": 2024,
+    "image": "public/images/project-04.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Fashion Store",
+    "description": "Интернет-магазин одежды.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "public/images/project-05.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Tech Market",
+    "description": "Магазин современной электроники.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "React"
+    ],
+    "rating": 4,
+    "year": 2025,
+    "image": "public/images/project-06.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Book World",
+    "description": "Онлайн-магазин книг.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 5,
+    "year": 2024,
+    "image": "public/images/project-07.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Flower Shop",
+    "description": "Магазин цветов с каталогом.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2026,
+    "image": "public/images/project-08.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Task Manager",
+    "description": "Приложение для управления задачами.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "public/images/project-09.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Weather App",
+    "description": "Приложение прогноза погоды.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "React"
+    ],
+    "rating": 4,
+    "year": 2025,
+    "image": "public/images/project-10.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Finance Tracker",
+    "description": "Приложение для учёта расходов.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "public/images/project-11.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Notes App",
+    "description": "Приложение для хранения заметок.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2025,
+    "image": "public/images/project-12.jpg"
+  }
+]
